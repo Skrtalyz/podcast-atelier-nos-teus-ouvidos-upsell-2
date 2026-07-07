@@ -1,0 +1,6 @@
+{
+  "name": "Atelier nos Teus Ouvidos",
+  "description": "Página de Upsell One-Click para o Podcast: Atelier nos Teus Ouvidos de Maria João Silva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
